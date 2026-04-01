@@ -1,0 +1,14 @@
+<suite name="HybridFrameworkSuite">
+
+    <listeners>
+        <listener class-name="utilities.ListenerClass"/>
+    </listeners>
+
+    <test name="Ecommerce Tests">
+        <classes>
+            <class name="tests.LoginTest"/>
+            <class name="tests.PurchaseTest"/>
+        </classes>
+    </test>
+
+</suite>
